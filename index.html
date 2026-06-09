@@ -1,0 +1,110 @@
+﻿<!DOCTYPE html>
+<html lang="en" data-theme="light">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Vanessa Mazzoleni</title>
+    <meta
+      name="description"
+      content="Portfolio of Vanessa Mazzoleni: light, space, interaction, 3D, research and communities."
+    />
+
+    <link rel="stylesheet" href="style.css" />
+    <script defer src="projects.js"></script>
+    <script defer src="main.js"></script>
+  </head>
+
+  <body>
+    <div class="background-media" aria-hidden="true">
+      <!-- Replace later with your own render/video -->
+      <div class="background-gradient"></div>
+    </div>
+
+    <div class="crt-overlay" aria-hidden="true"></div>
+
+    <div class="page-shell">
+      <header class="site-header">
+        <nav class="top-nav" aria-label="Main navigation">
+          <a href="#home" class="logo">VM</a>
+
+          <div class="nav-actions">
+            <div class="language-switcher" role="group" aria-label="Language switcher">
+              <button type="button" class="lang active" data-lang="en">EN</button>
+              <button type="button" class="lang" data-lang="it">IT</button>
+              <button type="button" class="lang" data-lang="fr">FR</button>
+              <button type="button" class="lang" data-lang="de">DE</button>
+            </div>
+
+            <button id="theme-toggle" class="theme-toggle" type="button">
+              Sunrise
+            </button>
+          </div>
+        </nav>
+
+        <section id="home" class="hero">
+          <p class="eyebrow" data-i18n="eyebrow">creative portfolio</p>
+
+          <h1 data-i18n="heroTitle">
+            Light, interaction and digital atmospheres.
+          </h1>
+
+          <p class="tagline" data-i18n="heroText">
+            Selected works across spatial visuals, interactive systems, 3D worlds,
+            research and collective events.
+          </p>
+        </section>
+      </header>
+
+      <main>
+        <section class="category-section" aria-labelledby="category-heading">
+          <p class="section-label" data-i18n="categoryLabel">Creative fields</p>
+          <h2 id="category-heading" data-i18n="categoryTitle">
+            Five connected areas of practice.
+          </h2>
+
+          <div id="category-grid" class="category-grid"></div>
+        </section>
+
+        <section class="projects-panel" aria-labelledby="projects-heading">
+          <div class="projects-header">
+            <div>
+              <p class="section-label" data-i18n="projectsLabel">Projects</p>
+              <h2 id="projects-heading" data-i18n="projectsTitle">Featured works</h2>
+            </div>
+
+            <p id="project-count" class="project-count">0 projects</p>
+          </div>
+
+          <div id="project-grid" class="project-grid" role="list"></div>
+        </section>
+
+        <section class="about-panel" aria-labelledby="about-heading">
+          <p class="section-label" data-i18n="aboutLabel">About</p>
+          <h2 id="about-heading" data-i18n="aboutTitle">
+            A portfolio built to grow slowly.
+          </h2>
+          <p data-i18n="aboutText">
+            This website is designed as a living archive: lightweight, accessible,
+            multilingual and easy to update through a simple project data file.
+          </p>
+        </section>
+      </main>
+
+      <footer class="site-footer">
+        <p>Vanessa Mazzoleni · HTML · CSS · JavaScript</p>
+      </footer>
+    </div>
+
+    <aside id="project-detail" class="project-detail hidden" aria-hidden="true">
+      <div class="detail-backdrop" data-close-detail></div>
+
+      <article class="detail-panel" role="dialog" aria-modal="true">
+        <button class="close-detail" type="button" data-close-detail>
+          Close
+        </button>
+
+        <div id="project-detail-content"></div>
+      </article>
+    </aside>
+  </body>
+</html>
